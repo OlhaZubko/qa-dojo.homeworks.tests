@@ -1,0 +1,15 @@
+{
+  "name": "course-dojo",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Olha",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.2"
+  }
+}
